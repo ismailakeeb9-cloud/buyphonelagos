@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>buyphonelagos.com.ng - Domain For Sale</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2e, #2c2c54);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 520px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+        }
+        h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        p {
+            font-size: 17px;
+            opacity: 0.9;
+        }
+        .price {
+            font-size: 26px;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #ffd369;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            background: #25d366;
+            color: white;
+            padding: 14px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .timer {
+            font-size: 22px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+        form {
+            margin-top: 25px;
+            text-align: left;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 6px;
+            border: none;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: #4e9cff;
+            color: #fff;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>buyphonelagos.com.ng is FOR SALE</h1>
+        <p>Premium domain for phone sales, ecommerce & Lagos audience.</p>
+
+        <div class="price">Selling Price: ₦250,000 (Negotiable)</div>
+
+        <div class="timer" id="countdown">Offer ends in: Loading...</div>
+
+        <a class="btn" href="https://wa.me/2348078242813" target="_blank">Chat on WhatsApp</a>
+
+        <form>
+            <label>Make an Offer:</label>
+            <input type="text" placeholder="Your Name" required>
+            <input type="number" placeholder="Your Offer (₦)" required>
+            <textarea placeholder="Message" rows="4" required></textarea>
+            <button type="submit" class="submit-btn">Send Offer</button>
+        </form>
+    </div>
+
+    <script>
+        // Countdown Timer
+        const targetDate = new Date().getTime() + (5 * 24 * 60 * 60 * 1000); // 5 days timer
+
+        setInterval(() => {
+            const now = new Date().getTime();
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                document.getElementById("countdown").innerHTML = "Offer period ended";
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById("countdown").innerHTML =
+                days + "d " + hours + "h " + minutes + "m " + seconds + "s";
+        }, 1000);
+    </script>
+</body>
+</html>
